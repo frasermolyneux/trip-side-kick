@@ -7,7 +7,6 @@ namespace MX.TripSideKick.Web.Pages;
 
 /// <summary>Error page for the brochure site. Never renders exception detail.</summary>
 [ResponseCache(Duration = 0, Location = ResponseCacheLocation.None, NoStore = true)]
-[IgnoreAntiforgeryToken]
 public class ErrorModel : PageModel
 {
     public string? RequestId { get; private set; }
