@@ -24,6 +24,18 @@ public sealed class HostRoutingTests(TripSideKickApplicationFactory factory)
     }
 
     [Fact]
+    public async Task Site_error_page_requires_antiforgery_for_unsafe_requests()
+    {
+        using var client = factory.CreateClientFor(TripSideKickApplicationFactory.SiteHost);
+
+        using var getResponse = await client.GetAsync(new Uri("/Error", UriKind.Relative));
+        using var postResponse = await client.PostAsync(new Uri("/Error", UriKind.Relative), null);
+
+        Assert.Equal(HttpStatusCode.OK, getResponse.StatusCode);
+        Assert.Equal(HttpStatusCode.BadRequest, postResponse.StatusCode);
+    }
+
+    [Fact]
     public async Task Site_host_does_not_expose_the_versioned_api()
     {
         using var client = factory.CreateClientFor(TripSideKickApplicationFactory.SiteHost);
