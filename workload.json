@@ -15,7 +15,7 @@
   "services": [
     {
       "name": "trip-side-kick-web",
-      "image": "acr7ca0fd3326df.azurecr.io/workloads/trip-side-kick/web@sha256:ace6604f7f06eedee6109979e47dbc23c521b45f0191043b68578f405d7a68cd",
+      "image": "acr7ca0fd3326df.azurecr.io/workloads/trip-side-kick/web@sha256:8448571419df23c65f1a28e487118f6e2256a9bb8de111e3c15b829c4dfe7e03",
       "runAs": "1654:1654",
       "environment": {
         "ASPNETCORE_ENVIRONMENT": "Production",
@@ -74,7 +74,7 @@
     },
     {
       "name": "trip-side-kick-postgres",
-      "image": "acr7ca0fd3326df.azurecr.io/workloads/trip-side-kick/postgres@sha256:38ffa298becb59e650f57ca260269f562c0922bc4774a149ac3174ef7e6c6469",
+      "image": "acr7ca0fd3326df.azurecr.io/workloads/trip-side-kick/postgres@sha256:93e2624809a05f0bca274ee33406b81ae49a52820445ff71d7734fac44048b55",
       "runAs": "999:1654",
       "networks": [
         "database"
