@@ -1,6 +1,6 @@
 # AGENTS.md — trip-side-kick
 
-.NET 10 modular monolith: Razor brochure on tripsidekick.net, React PWA/BFF on
+.NET 11 modular monolith: Razor brochure on tripsidekick.net, React PWA/BFF on
 tripsidekick.app. PostgreSQL 18 and constrained containers replace the Azure SQL/
 App Service runtime. Read `.github/copilot-instructions.md`,
 `docs/workload-consolidation.md` and `docs/identity-and-access.md` first.

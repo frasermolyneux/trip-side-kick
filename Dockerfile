@@ -5,7 +5,7 @@ RUN npm ci
 COPY src/MX.TripSideKick.Web/ClientApp/ ./
 RUN npm run build
 
-FROM mcr.microsoft.com/dotnet/sdk:10.0 AS build
+FROM mcr.microsoft.com/dotnet/sdk:11.0 AS build
 WORKDIR /source
 ARG BUILD_VERSION
 ARG ASSEMBLY_VERSION
@@ -23,7 +23,7 @@ RUN test -n "$BUILD_VERSION" && test -n "$ASSEMBLY_VERSION" && test -n "$FILE_VE
     /p:SourceRevisionId="$SOURCE_REVISION" /p:RepositoryCommit="$SOURCE_REVISION" \
     /p:IncludeSourceRevisionInInformationalVersion=false
 
-FROM mcr.microsoft.com/dotnet/aspnet:10.0
+FROM mcr.microsoft.com/dotnet/aspnet:11.0
 WORKDIR /app
 ENV ASPNETCORE_HTTP_PORTS=8080 ASPNETCORE_ENVIRONMENT=Production DOTNET_EnableDiagnostics=0 \
     TRIPSIDEKICK_RUNTIME_FILE=/run/secrets/runtime-configuration
