@@ -5,7 +5,7 @@ for the authoritative constrained-runtime/CI contract.
 
 ## Architecture
 
-One .NET 10 modular monolith serves two strictly isolated host surfaces:
+One .NET 11 modular monolith serves two strictly isolated host surfaces:
 
 * `tripsidekick.net`: anonymous Razor brochure pages and `SiteAssets/`.
 * `tripsidekick.app`: React PWA bundle in generated `wwwroot/`, `/v1` BFF/API,
