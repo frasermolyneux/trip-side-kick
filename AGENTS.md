@@ -5,6 +5,8 @@ tripsidekick.app. PostgreSQL 18 and constrained containers replace the Azure SQL
 App Service runtime. Read `.github/copilot-instructions.md`,
 `docs/workload-consolidation.md` and `docs/identity-and-access.md` first.
 
+For shared delivery standards, see the [delivery workflow](https://github.com/frasermolyneux/.github/blob/main/docs/delivery-workflow.md).
+
 ## Validation
 
 ```powershell
