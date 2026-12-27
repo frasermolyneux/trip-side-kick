@@ -15,15 +15,15 @@
   "dependencies": {
     "@emotion/react": "^11.14.0",
     "@emotion/styled": "^11.14.1",
-    "@hookform/resolvers": "^7.0.22",
+    "@hookform/resolvers": "^7.0.27",
     "@microsoft/applicationinsights-web": "^3.4.8",
     "@mui/material": "^9.6.0",
-    "@tanstack/react-query": "^5.108.7",
+    "@tanstack/react-query": "^5.108.9",
     "date-fns": "^4.1.0",
     "openapi-fetch": "^0.17.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "react-hook-form": "^7.93.0",
+    "react-hook-form": "^7.94.0",
     "react-router": "^8.5.5",
     "zod": "^4.6.7"
   },
@@ -35,12 +35,12 @@
     "@types/node": "^26.6.12",
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
-    "@vitejs/plugin-react": "^6.3.1",
+    "@vitejs/plugin-react": "^6.4.0",
     "jsdom": "^31.3.0",
-    "msw": "^3.0.11",
+    "msw": "^3.0.13",
     "openapi-typescript": "^7.13.0",
     "typescript": "~5.9.3",
-    "vite": "^8.4.4",
+    "vite": "^8.4.6",
     "vitest": "^5.1.2"
   }
 }
